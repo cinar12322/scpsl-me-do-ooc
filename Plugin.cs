@@ -11,7 +11,7 @@ namespace me_do_ooc
     {
         public override string Name => "me_do_ooc";
         public override string Author => "cinar";
-        public override Version Version => new Version(1, 0, 1);
+        public override Version Version => new Version(0, 1, 0);
     }
 
     public class Config : IConfig
