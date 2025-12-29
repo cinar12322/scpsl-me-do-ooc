@@ -1,0 +1,42 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net48</TargetFramework>
+		<PlatformTarget>x64</PlatformTarget>
+		<LangVersion>latest</LangVersion>
+		<Nullable>disable</Nullable>
+		<ImplicitUsings>disable</ImplicitUsings>
+	</PropertyGroup>
+
+	<ItemGroup>
+	  <PackageReference Include="Exiled.Dev.References" Version="1.0.4" />
+	</ItemGroup>
+
+<ItemGroup>
+	  <Reference Include="Assembly-CSharp">
+	    <HintPath>..\..\..\..\..\..\secepele\steamapps\common\SCP Secret Laboratory Dedicated Server\SCPSL_Data\Managed\Assembly-CSharp.dll</HintPath>
+	  </Reference>
+	  <Reference Include="Assembly-CSharp-firstpass">
+	    <HintPath>..\..\..\..\Desktop\ldasad\Assembly-CSharp-firstpass.dll</HintPath>
+	  </Reference>
+	  <Reference Include="Exiled.API">
+	    <HintPath>..\..\..\..\Desktop\ldasad\Exiled.API.dll</HintPath>
+	  </Reference>
+	  <Reference Include="Exiled.CustomRoles">
+	    <HintPath>..\..\..\..\Downloads\Exiled (2)\EXILED\Plugins\Exiled.CustomRoles.dll</HintPath>
+	  </Reference>
+	  <Reference Include="Exiled.Events">
+	    <HintPath>..\..\..\..\Desktop\ldasad\Exiled.Events.dll</HintPath>
+	  </Reference>
+	  <Reference Include="LabApi">
+	    <HintPath>..\..\..\..\..\..\secepele\steamapps\common\SCP Secret Laboratory Dedicated Server\SCPSL_Data\Managed\LabApi.dll</HintPath>
+	  </Reference>
+	  <Reference Include="NorthwoodLib">
+	    <HintPath>..\..\..\..\Desktop\ldasad\NorthwoodLib.dll</HintPath>
+	  </Reference>
+	  <Reference Include="RueI">
+	    <HintPath>..\..\..\..\Downloads\RueI.dll</HintPath>
+	  </Reference>
+	</ItemGroup>
+
+</Project>

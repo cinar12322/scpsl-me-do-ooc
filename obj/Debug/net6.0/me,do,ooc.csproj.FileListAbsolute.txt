@@ -1,0 +1,5 @@
+C:\Users\pc\source\repos\me,do,ooc\me,do,ooc\obj\Debug\net6.0\me,do,ooc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pc\source\repos\me,do,ooc\me,do,ooc\obj\Debug\net6.0\me,do,ooc.AssemblyInfoInputs.cache
+C:\Users\pc\source\repos\me,do,ooc\me,do,ooc\obj\Debug\net6.0\me,do,ooc.AssemblyInfo.cs
+C:\Users\pc\source\repos\me,do,ooc\me,do,ooc\obj\Debug\net6.0\me,do,ooc.csproj.CoreCompileInputs.cache
+C:\Users\pc\source\repos\me,do,ooc\me,do,ooc\obj\Debug\net6.0\me,do,ooc.csproj.AssemblyReference.cache
